@@ -24,3 +24,5 @@ README.md Descripción del proyecto
 06f7b51 feat: cargar dataset cardiovascular desde UCI
 bd52f85 chore: agregar notebook principal del pipeline
 4c8c3dc chore: inicializar estructura del proyecto
+## Resultado clave
+El 45.9% de los pacientes del dataset presenta enfermedad cardíaca.
